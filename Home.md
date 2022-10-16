@@ -18,6 +18,6 @@ Main Function of this API
 - Also Recommend the best area to find the most diverse group of Pokemon.
 
 ## Made with:
-Python version : 3.10.5
-[FastAPI](https://fastapi.tiangolo.com/) 
-[PokeApi](https://pokeapi.co/docs/v2)
+- Python version : 3.10.5
+- [FastAPI](https://fastapi.tiangolo.com/) 
+- [PokeApi](https://pokeapi.co/docs/v2)
