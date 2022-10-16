@@ -1,5 +1,5 @@
 # Welcome to the bkya-pokemon wiki!
-## Here diagram with architecture for the API
+## Here's a diagram with the architecture for the API.
 ![Screenshot from 2022-10-16 18-12-16](https://user-images.githubusercontent.com/51211089/196063815-239d93c8-e3b1-4c7e-a725-50bd3cf826f6.png)
 
 The architecture is componed by three main layers and is based from MVC Software Architectures:
