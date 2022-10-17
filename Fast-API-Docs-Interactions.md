@@ -13,3 +13,4 @@
 ![Screenshot from 2022-10-16 20-30-41](https://user-images.githubusercontent.com/51211089/196070667-f3375935-15ad-45bb-8811-6e60bd89dbf2.png)
 ### Click on Execute button, here the json result
 ![Screenshot from 2022-10-16 20-32-05](https://user-images.githubusercontent.com/51211089/196070857-3a65fddd-8a29-4b40-b244-fd97182981e0.png)
+## Note: Fast API docs works better in google chrome browser.
