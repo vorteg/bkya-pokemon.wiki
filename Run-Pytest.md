@@ -1,5 +1,5 @@
 # Steps to run Pytest
-### From root bkya-pokemon directory, execute:
+### From bkya-pokemon root directory, execute:
 `pytest`
 ### Find the test in src/test_app.py
 The test case is to check empty body request and challenge locations
